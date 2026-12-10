@@ -96,6 +96,32 @@ Support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 Die GLX Programmfamilie
+
+GLX Mail Guard gehört zu diesen GLX Programmgruppen:
+
+**GLX Mail & Spamschutz** · [Gruppe anzeigen](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-mail&type=repositories)
+- [GLX Mail Server](https://github.com/Dreamdancer100/GLX-Mail-Server) – Mailserver für deine externen E-Mail-Konten
+- [GLX Mail Windows](https://github.com/Dreamdancer100/GLX-Mail-Windows) – E-Mail-Programm für Windows mit Kalender und Adressbuch
+- [GLX Mail Postfach](https://github.com/Dreamdancer100/GLX-Mail-Postfach-Mailbox-) – dein eigenes GLX Postfach mit Kalender, Adressbuch und Sicherung
+- [GLX MailGuard Server](https://github.com/Dreamdancer100/GLX-MailGuard-Server) – Spam- und Mailschutz für deinen eigenen Mailserver
+- [GLX Spam Guard](https://github.com/Dreamdancer100/GLX-Spam-Guard) – Spamfilter für Windows mit Sperr- und Erlaubt-Listen
+- [GLX Mail Reload](https://github.com/Dreamdancer100/Nextcloud-GLX-Mail-Reload) – Nextcloud-App, die Nextcloud Mail aktuell hält
+
+**Nextcloud-Apps & Helfer** · [Gruppe anzeigen](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-nextcloud&type=repositories)
+- [GLX Photo Manager](https://github.com/Dreamdancer100/GLX-Photo-Manager-Nextcloud-App-) – Nextcloud-App, die Fotosammlungen ordnet und aufräumt
+- [GLX Fullscreen Apps](https://github.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps) – Nextcloud-App: Apps im Vollbild nutzen
+- [GLX Mail Reload](https://github.com/Dreamdancer100/Nextcloud-GLX-Mail-Reload) – Nextcloud-App, die Nextcloud Mail aktuell hält
+- [GLX Radio Nextcloud](https://github.com/Dreamdancer100/Nextcloud-GLX-Radio) – Internetradio in deiner Nextcloud
+- [GLX Passwords](https://github.com/Dreamdancer100/GLX-Passwords) – Firefox-Passwortassistent für Nextcloud Passwords
+- [GLX Senden An](https://github.com/Dreamdancer100/GLX-Senden-An) – Firefox-Add-on, das Bilder per Rechtsklick in deine Nextcloud schickt
+
+🔎 [Alle GLX Programme auf GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 Lizenz
 
 Copyright © 2026 GLX Tools – Gordon Lehmann.  
