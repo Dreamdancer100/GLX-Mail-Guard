@@ -167,6 +167,9 @@ From outside, Mail Guard only accepts entries from Spam Guard and GLX Mail. It d
 
 ## 🧪 Trial & License
 
+- Try all features free for **7 days**.
+- After that, the licence costs **€19.99**.
+
 Licence token from [glx-tools.de](https://glx-tools.de). The app is licensed under the AGPL-3.0-or-later.
 
 ---

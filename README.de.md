@@ -167,6 +167,9 @@ Der Mail Guard nimmt Einträge von außen nur vom Spam Guard und von GLX Mail an
 
 ## 🧪 Testzeitraum & Lizenz
 
+- **7 Tage** kostenlos mit allen Funktionen testen.
+- Danach **19,99 €** für die Lizenz.
+
 Lizenz-Token über [glx-tools.de](https://glx-tools.de). Die App steht unter der AGPL-3.0-or-later.
 
 ---
